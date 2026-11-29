@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Below Racing</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<canvas id="c"></canvas>
+<div id="hint"></div>
+<div id="top"><button class="btn sm" id="bQ"></button><button class="btn sm" id="bWx"></button><button class="btn sm" id="bSnd">🔊</button><span id="fuel">⛽ ∞</span><span id="coin"></span><span id="dia"></span><span class="badge">👑 ADMIN</span></div>
+
+<div id="menu" class="screen on">
+  <h1>BELOW RACING</h1>
+  <button class="btn" id="bPlay">PLAY</button>
+  <button class="btn" id="bGarage">GARASI</button>
+  <button class="btn" id="bMis">MISI</button>
+  <button class="btn" id="bMulti">MULTIPLAYER</button>
+</div>
+
+<div id="garage" class="screen">
+  <div class="panel">
+    <div class="row"><button class="btn sm" id="gPrev">◀</button><b id="gname"></b><button class="btn sm" id="gNext">▶</button></div>
+    <div id="stats"></div>
+    <div id="upg" class="row"></div>
+    <div id="sw" class="row"></div>
+    <div class="row"><button class="btn sm" id="gBack">KEMBALI</button><button class="btn sm" id="gBuy">PILIH (GRATIS)</button><button class="btn sm" id="gPlay">PLAY</button></div>
+  </div>
+</div>
+
+<div id="missions" class="screen"><div class="panel"><b id="lvl"></b><div id="mlist"></div><button class="btn sm" id="mBack">KEMBALI</button></div></div>
+
+<div id="multi" class="screen"><div class="panel">
+  <b>MULTIPLAYER ONLINE</b>
+  <div class="row"><input id="mName" placeholder="Nama" maxlength="12"></div>
+  <div class="row"><button class="btn sm" id="mHost">BUAT ROOM</button><input id="mCode" placeholder="KODE" maxlength="5"><button class="btn sm" id="mJoin">GABUNG</button></div>
+  <div id="mStat">Belum terhubung</div>
+  <div class="row"><button class="btn sm" id="mBack2">KEMBALI</button><button class="btn sm" id="mGo" style="display:none">MULAI BALAP</button></div>
+</div></div>
+
+<div id="hud" class="screen">
+  <div id="mp"></div><div id="spd"><b id="kmh">0</b> KM/J</div>
+  <div id="nitro"><i id="nbar"></i></div>
+  <div id="dist"></div>
+  <button class="btn sm" id="hCar">KELUAR MOBIL</button><button class="btn sm" id="hCam">KAMERA</button><button class="btn sm" id="hMenu">MENU</button>
+</div>
+
+<div id="ctrl" class="screen">
+  <div class="grp"><button class="cb" data-k="l">◀</button><button class="cb" data-k="r">▶</button></div>
+  <div class="grp"><button class="cb" data-k="b">REM</button><button class="cb n" data-k="n">NITRO</button><button class="cb g" data-k="g">GAS</button></div>
+</div>
+
+<script src="js/three.min.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/garage.js"></script>
+<script src="js/peerjs.min.js"></script>
+<script src="js/multi.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/gfx.js"></script>
+<script src="js/main.js"></script>
+</body></html>

@@ -1,0 +1,4 @@
+node_modules/
+android/
+www/js/three.min.js
+www/js/peerjs.min.js
